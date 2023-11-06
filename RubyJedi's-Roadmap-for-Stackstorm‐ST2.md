@@ -1,6 +1,6 @@
 ## Overview
 
-Restoring a code base is much like restoring an old vehicle. You need a plan, and you need to start from the ground and work your way up. This roadmap is my general plan to "Restoring" the stackstorm code base and underlying dependencies to current levels.
+Restoring a code base is much like restoring an old vehicle. You need a plan, and you need to start from the bare framework and work your way up. This roadmap is my general plan to "Restoring" the stackstorm code base and underlying dependencies to current levels.
 
 ## Work Phases
 ### Update Code to Current Python/Dependencies
