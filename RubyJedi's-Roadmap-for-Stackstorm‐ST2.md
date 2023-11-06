@@ -10,7 +10,7 @@ Restoring a code base is much like restoring an old vehicle. You need a plan, an
 #### Expected Outcome
   * Python Interpreter, version 3.9 through 3.11.  (3.12 introduces an extra layer of deprecations I'm not prepared to deal with at this time)
   * Package Dependencies up to latest. I am holding back JsonSchema for the time being.
-  * Server Releases at current levels (this should come automatically with updating Package Dependencies)
+  * Server Dependencies - releases at current levels should be usable (this outcome should come automatically through updating Package Dependencies)
     * MongoDB
     * RabbitMQ
     * Redis
