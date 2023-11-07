@@ -9,8 +9,7 @@ Restoring a code base is much like restoring an old vehicle. You need a plan, an
 * Update unit-tests to continue working with updated packages; remove and replace dead-end or abandoned unit-testing tools as needed
   * **unittest2** seems to have been a stop-gap solution for Python2. Reworked code to just point to **unittest** equivalents in Python3.
   * **nose** is no longer maintained; replaced with [pynose](https://github.com/mdmintz/pynose). Stdout capturing is a little different in pynose, which led to much noisier tests. Will clean that up later (capture/nocapture flags in Makefile, probably), but it's a lower-priority task item.
-  * Likewise, the corresponding nose-plugins used were internally forked ([rubyjedi/nose-py3-parallel]
-(https://github.com/rubyjedi/nose-py3-parallel)) and ([rubyjedi/nose-py3-timer](https://github.com/rubyjedi/nose-py3-timer)) so they could point to pynose
+  * Likewise, the corresponding nose-plugins used were internally forked ([rubyjedi/nose-py3-parallel](https://github.com/rubyjedi/nose-py3-parallel) ) and ( [rubyjedi/nose-py3-timer](https://github.com/rubyjedi/nose-py3-timer) ) so they could point to pynose
   * **orquesta** was also internally forked ([rubyjedi/orquesta](https://github.com/rubyjedi/orquesta)) for same reasons as nose-plugins.
   * **stackstorm-flake8** was taken out as a dependency, and (for now) replaced with just flake8. Maybe I'm butchering it, and maybe I'll refactor this back to a fork of stackstorm-flake8 later.
 
@@ -23,4 +22,4 @@ Restoring a code base is much like restoring an old vehicle. You need a plan, an
     * Redis
 
 ### Server Enhancements
-For now, the only burning issue on my list is adding support for "Multiple Python Versions", via [pyenv](https://github.com/pyenv/pyenv)
+For now, the only burning issue on my list is adding support for "Multiple Python Versions", via [pyenv](https://github.com/pyenv/pyenv) This is the [first issue](https://github.com/rubyjedi/stackstorm-st2/issues/2) on my list.
